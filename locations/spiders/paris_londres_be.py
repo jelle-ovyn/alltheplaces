@@ -7,7 +7,7 @@ from locations.items import Feature
 
 class ParisLondresBESpider(Spider):
     name = "paris_londres_be"
-    item_attributes = {"brand": "Paris Londres", "name": "Paris Londres"}
+    item_attributes = {"brand": "Paris Londres", "brand_wikidata": "Q142878746", "name": "Paris Londres"}
     start_urls = ["https://www.parislondres.be/nl/winkels"]
 
     def parse(self, response):
